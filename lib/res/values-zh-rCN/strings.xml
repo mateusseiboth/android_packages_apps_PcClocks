@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="clock_bignum_name">大数字</string>
+    <string name="clock_bignum_description">带大号数字的指针表盘</string>
+    <string name="clock_calligraphy_name">书法</string>
+    <string name="clock_calligraphy_description">斜体衬线数字</string>
+    <string name="clock_growth_name">镂空</string>
+    <string name="clock_growth_description">带镂空切口的修长数字</string>
+    <string name="clock_inflate_name">蓬松</string>
+    <string name="clock_inflate_description">圆润重叠的数字</string>
+    <string name="clock_metro_name">轨道</string>
+    <string name="clock_metro_description">地铁线路风格的数字</string>
+    <string name="clock_numoverlap_name">叠影</string>
+    <string name="clock_numoverlap_description">双色大号重叠数字</string>
+    <string name="clock_weather_name">天气</string>
+    <string name="clock_weather_description">显示时间、日期与天气</string>
+</resources>
