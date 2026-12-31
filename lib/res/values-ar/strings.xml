@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="clock_bignum_name">أرقام كبيرة</string>
+    <string name="clock_bignum_description">قرص تناظري بأرقام كبيرة</string>
+    <string name="clock_calligraphy_name">فن الخط</string>
+    <string name="clock_calligraphy_description">أرقام مائلة ذات حواف</string>
+    <string name="clock_growth_name">استنسل</string>
+    <string name="clock_growth_description">أرقام طويلة بقصّات استنسل</string>
+    <string name="clock_inflate_name">منتفخة</string>
+    <string name="clock_inflate_description">أرقام دائرية متداخلة</string>
+    <string name="clock_metro_name">النقل</string>
+    <string name="clock_metro_description">أرقام مرسومة كخطوط نقل</string>
+    <string name="clock_numoverlap_name">متداخلة</string>
+    <string name="clock_numoverlap_description">أرقام كبيرة متداخلة بلونين</string>
+    <string name="clock_weather_name">الطقس</string>
+    <string name="clock_weather_description">الوقت مع التاريخ والطقس</string>
+</resources>
