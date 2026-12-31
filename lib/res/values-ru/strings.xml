@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="clock_bignum_name">Крупные цифры</string>
+    <string name="clock_bignum_description">Аналоговый циферблат с крупными цифрами</string>
+    <string name="clock_calligraphy_name">Каллиграфия</string>
+    <string name="clock_calligraphy_description">Курсивные цифры с засечками</string>
+    <string name="clock_growth_name">Трафарет</string>
+    <string name="clock_growth_description">Высокие цифры с трафаретными разрывами</string>
+    <string name="clock_inflate_name">Надутые</string>
+    <string name="clock_inflate_description">Круглые перекрывающиеся цифры</string>
+    <string name="clock_metro_name">Транспорт</string>
+    <string name="clock_metro_description">Цифры в виде транспортных линий</string>
+    <string name="clock_numoverlap_name">Перекрытие</string>
+    <string name="clock_numoverlap_description">Крупные перекрывающиеся цифры двух цветов</string>
+    <string name="clock_weather_name">Погода</string>
+    <string name="clock_weather_description">Время с датой и погодой</string>
+</resources>
